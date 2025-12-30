@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>خياط الكاشخ</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- أيقونات -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<div class="container">
+    <h1>نظام محل الخياطة</h1>
+
+    <!-- إضافة طلب -->
+    <div class="card">
+        <h2><span class="material-icons">add</span> طلب جديد</h2>
+
+        <form id="orderForm">
+            <div class="input-group">
+                <span class="material-icons">person</span>
+                <input type="text" id="name" placeholder="اسم العميل" required>
+            </div>
+
+            <div class="input-group">
+                <span class="material-icons">phone</span>
+                <input type="text" id="phone" placeholder="رقم الجوال" required>
+            </div>
+
+            <div class="input-group">
+                <span class="material-icons">content_cut</span>
+                <input type="text" id="type" placeholder="نوع الطلب" required>
+            </div>
+
+            <div class="input-group">
+                <span class="material-icons">payments</span>
+                <input type="number" id="price" placeholder="السعر" required>
+            </div>
+
+            <button type="submit">
+                <span class="material-icons">save</span>
+                حفظ الطلب
+            </button>
+        </form>
+    </div>
+
+    <!-- الطلبات -->
+    <div class="card">
+        <h2><span class="material-icons">list</span> الطلبات</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>العميل</th>
+                    <th>الجوال</th>
+                    <th>الطلب</th>
+                    <th>السعر</th>
+                    <th>الحالة</th>
+                </tr>
+            </thead>
+            <tbody id="ordersTable"></tbody>
+        </table>
+    </div>
+
+</div>
+
+<script src="scrpt.js"></script>
+</body>
+</html>
